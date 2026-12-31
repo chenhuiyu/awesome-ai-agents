@@ -1,3 +1,9 @@
+> **Reading this reference copy**
+>
+> The catalog and project counts below belong to [Nipuna Ranasinghe’s upstream collection](https://github.com/NipunaRanasinghe/awesome-ai-agents). To compare two frameworks, use one task with an interrupted tool call. Look for a saved step, a retry policy and an execution trace in each project’s examples. Mark undocumented behavior as unknown.
+>
+> [Build the underlying mechanisms in Python](https://github.com/chenhuiyu/agent-engineering-from-scratch) · [Browse Huiyu’s own projects](https://chenhuiyu.github.io/repo-atlas/)
+
 <div align="center">
 
 <!-- title -->
